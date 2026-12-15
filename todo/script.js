@@ -31,7 +31,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 typeof task.completed === 'boolean'
             );
         } catch (error) {
-            console.warn('Unable to load tasks:', error);
+            console.warn('Unable to Load the tasks:', error);
             return [];
         }
     };
