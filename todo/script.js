@@ -44,7 +44,7 @@ document.addEventListener('DOMContentLoaded', () => {
         try {
             localStorage.setItem('tasks', JSON.stringify(tasks));
         } catch (error) {
-            console.warn('Unable to save tasks:', error);
+            console.warn('Unable to save Tasks:', error);
         }
     };
 
