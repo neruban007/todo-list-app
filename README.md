@@ -34,4 +34,4 @@ This is a simple and elegant to-do list application built with HTML, CSS, and Ja
 
 Contributions are welcome! If you have any ideas for improvement or have found a bug, please open an issue or submit a pull request.
 
-Positive criticism and appreciation
+Positive criticism and appreciation are welcomed
