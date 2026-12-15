@@ -1,6 +1,6 @@
 # To-Do List App
 
-This is a simple and elegant to-do list application built with HTML, CSS, and JavaScript. It helps you keep track of your tasks, and your data is saved in your browser's local storage.
+This is a simple and elegant to-do list application built with HTML, CSS, and JavaScript. It helps you keep track of your tasks, and your data is saved in your browser's local storage. To schedule your list and improve your productivity
 
 ## Features
 
